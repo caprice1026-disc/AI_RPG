@@ -1,6 +1,6 @@
 # AI_RPG
 
-[English](README.en.md) · [開発ガイド](docs/development.md) · [プレイテストガイド](docs/playtest-guide.md)
+[English](README.en.md) · [開発ガイド](docs/development.md) · [プレイテストガイド](docs/playtest-guide.md) · [開発メモ（研究・実装アイデア）](dev_memo.md)
 
 AI_RPGは、自由入力と行動候補で遊び、ブラウザで自分の短編を作れるAI TRPGのMVPです。
 LLMが行動を提案し、確定した結果を描写します。判定・乱数・HP・所持品の変更はGame Engineが計算し、PostgreSQLへ保存します。
